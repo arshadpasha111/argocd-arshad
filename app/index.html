@@ -1,9 +1,88 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <title>Argo CD Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 40px;
+      border-radius: 12px;
+    }
+
+    h1 {
+      color: #00d8ff;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ffd700;
+      margin-top: 30px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: rgba(255, 255, 255, 0.1);
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 6px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
 </head>
+
 <body>
-  <h1>🚀 Deployed using Argo CD (GitOps)</h1>
+  <div class="container">
+    <h1>🚀 Deployed using Argo CD</h1>
+    <p>
+      This application is deployed using <strong>GitOps</strong> principles
+      with <strong>Argo CD</strong> on Kubernetes.
+    </p>
+
+    <h2>📦 Tech Stack</h2>
+    <ul>
+      <li>✔ Kubernetes</li>
+      <li>✔ Argo CD</li>
+      <li>✔ GitHub</li>
+      <li>✔ Docker</li>
+      <li>✔ NGINX</li>
+      <li>Mohd Arshad</li>
+    </ul>
+
+    <h2>🔄 GitOps Flow</h2>
+    <p>
+      Code → GitHub → Argo CD → Kubernetes Cluster
+    </p>
+
+    <footer>
+      <p>© 2026 | Argo CD GitOps Demo</p>
+    </footer>
+  </div>
 </body>
 </html>
