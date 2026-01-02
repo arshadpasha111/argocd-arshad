@@ -1,0 +1,7 @@
+apiVersion: v1
+data:
+  index.html: "<!DOCTYPE html>\n<html>\n<head>\n  <title>Argo CD Demo</title>\n</head>\n<body>\n
+    \ <h1>\U0001F680 Deployed using Argo CD (GitOps)</h1>\n</body>\n</html>\n"
+kind: ConfigMap
+metadata:
+  name: html-config
